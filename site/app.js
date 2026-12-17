@@ -8,9 +8,10 @@
       title: 'DB Netzkarte',
       subtitle: 'Höchstgeschwindigkeit, Takt im Fern- und Regionalverkehr und geplante Sperrungen im deutschen Schienennetz.',
       layer: 'Ebene',
-      m_speed: 'Höchstgeschwindigkeit',
-      m_ice: 'ICE-Takt',
-      m_fv: 'Fernverkehr gesamt (ICE + IC/EC)',
+      color_ttl: 'Farbe = Höchstgeschwindigkeit',
+      m_speed: 'Nur Höchstgeschwindigkeit (alle Strecken)',
+      m_ice: 'Nur ICE',
+      m_fv: 'Fernverkehr (ICE + IC/EC)',
       m_rv: 'Regionalverkehr (RE/RB)',
       m_sb: 'S-Bahn',
       overlays: 'Zusatzebenen',
@@ -26,11 +27,11 @@
       cl_none: 'Keine erfassten Sperrungen in diesem Monat.',
       speed_ttl: 'Zulässige Höchstgeschwindigkeit',
       unknown: 'unbekannt',
-      freq_ttl: 'Züge pro Stunde und Richtung (06–22 Uhr)',
+      freq_ttl: 'Breite = Züge pro Stunde und Richtung (06–22 Uhr)',
       every2h: 'alle 2 h',
       perh: '× / h',
-      width_note: 'Linienbreite = Zugzahl. Dünne graue Linien: ohne diesen Verkehr.',
-      speed_note: 'Breitere Linien = schneller. Quelle: OpenStreetMap (maxspeed).',
+      width_note: 'Dünne graue Linien: Strecken ohne diesen Verkehr.',
+      speed_note: 'Alle Strecken, breiter = schneller. Quelle: OpenStreetMap (maxspeed).',
       track: 'Strecke',
       line_no: 'Streckennr.',
       speed: 'Höchstgeschw.',
@@ -59,9 +60,10 @@
       title: 'DB Network Map',
       subtitle: 'Maximum line speed, long-distance and regional train frequency, and planned closures on the German rail network.',
       layer: 'Layer',
-      m_speed: 'Maximum speed',
-      m_ice: 'ICE frequency',
-      m_fv: 'All long-distance (ICE + IC/EC)',
+      color_ttl: 'Colour = maximum speed',
+      m_speed: 'Max speed only (all lines)',
+      m_ice: 'ICE only',
+      m_fv: 'Long-distance (ICE + IC/EC)',
       m_rv: 'Regional trains (RE/RB)',
       m_sb: 'S-Bahn',
       overlays: 'Overlays',
@@ -77,11 +79,11 @@
       cl_none: 'No recorded closures in this month.',
       speed_ttl: 'Maximum permitted speed',
       unknown: 'unknown',
-      freq_ttl: 'Trains per hour per direction (06:00–22:00)',
+      freq_ttl: 'Width = trains per hour per direction (06:00–22:00)',
       every2h: 'every 2 h',
       perh: '× / h',
-      width_note: 'Line width = number of trains. Thin grey lines: none of this service.',
-      speed_note: 'Wider lines = faster. Source: OpenStreetMap (maxspeed).',
+      width_note: 'Thin grey lines: no such service.',
+      speed_note: 'All lines, wider = faster. Source: OpenStreetMap (maxspeed).',
       track: 'Line',
       line_no: 'Line no.',
       speed: 'Max speed',
@@ -128,18 +130,19 @@
 
   // ---------------------------------------------------------------- palette
   // Ordinal blue ramp for speed (light = slow, dark = fast)
+  // Speed: green (slow) -> red (fast)
   const SPEED = [
-    [0, '#86b6ef', '≤ 100'],
-    [101, '#5598e7', '101–140'],
-    [141, '#2a78d6', '141–160'],
-    [161, '#1c5cab', '161–200'],
-    [201, '#104281', '201–250'],
-    [251, '#0d366b', '> 250'],
+    [0, '#2e9e4f', '≤ 100'],
+    [101, '#8cc63f', '101–140'],
+    [141, '#e0b800', '141–160'],
+    [161, '#f39200', '161–200'],
+    [201, '#e8501f', '201–250'],
+    [251, '#c0172b', '> 250'],
   ];
-  const UNKNOWN = '#c3c2b7';
+  const UNKNOWN = '#a8a7a0';
   const BASE = '#aeada6';
-  const CAT_COLOR = { ice: '#2a78d6', fv: '#2a78d6', rv: '#1baf7a', sb: '#c98500' };
-  const CRIT = '#d03b3b', SERIOUS = '#ec835a', DONE = '#b9b8b0';
+  const INK2 = '#52514e';
+  const CRIT = '#7b2cbf', SERIOUS = '#a77de0', DONE = '#b9b8b0';
 
   // ---------------------------------------------------------------- map
   const protocol = new pmtiles.Protocol();
@@ -211,16 +214,16 @@
     map.addLayer({
       id: 'speed', type: 'line', source: 'net', 'source-layer': 'tracks',
       filter: ['==', ['get', 'st'], 'active'],
-      layout: { 'line-cap': 'round', 'line-join': 'round', 'line-sort-key': ['coalesce', ['get', 'v'], 0] },
+      layout: { visibility: 'none', 'line-cap': 'round', 'line-join': 'round', 'line-sort-key': ['coalesce', ['get', 'v'], 0] },
       paint: { 'line-color': speedColor(), 'line-width': speedWidth() },
     }, firstLabel);
 
     // Frequency layer (width = trains/hour)
     map.addLayer({
       id: 'freq', type: 'line', source: 'net', 'source-layer': 'tracks',
-      filter: ['>', valueExpr('ice'), 0],
-      layout: { visibility: 'none', 'line-cap': 'round', 'line-join': 'round', 'line-sort-key': valueExpr('ice') },
-      paint: { 'line-color': CAT_COLOR.ice, 'line-opacity': 0.9, 'line-width': scaleByZoom(widthStops(valueExpr('ice'))) },
+      filter: ['>', valueExpr('fv'), 0.04],
+      layout: { 'line-cap': 'round', 'line-join': 'round', 'line-sort-key': valueExpr('fv') },
+      paint: { 'line-color': speedColor(), 'line-opacity': 0.95, 'line-width': scaleByZoom(widthStops(valueExpr('fv'))) },
     }, firstLabel);
 
     // Closures
@@ -438,7 +441,7 @@
   }
 
   // ---------------------------------------------------------------- mode + legend
-  let mode = 'speed';
+  let mode = 'fv';
   function setMode(m) {
     mode = m;
     const isSpeed = m === 'speed';
@@ -448,7 +451,6 @@
       const v = valueExpr(m);
       map.setFilter('freq', ['>', v, 0.04]);
       map.setLayoutProperty('freq', 'line-sort-key', v);
-      map.setPaintProperty('freq', 'line-color', CAT_COLOR[m]);
       map.setPaintProperty('freq', 'line-width', scaleByZoom(widthStops(v)));
     }
     map.setPaintProperty('base', 'line-color', isSpeed ? UNKNOWN : BASE);
@@ -466,20 +468,21 @@
 
   function renderLegend() {
     const el = document.getElementById('legend');
+    const speedRows = (widths) =>
+      SPEED.map(([, col, lab], i) => `<div><span class="sw" style="height:${widths ? widths[i] : 5}px;background:${col}"></span>${lab} km/h</div>`).join('') +
+      `<div><span class="sw" style="height:${widths ? 2 : 5}px;background:${UNKNOWN}"></span>${t('unknown')}</div>`;
     if (mode === 'speed') {
-      el.innerHTML = `<div class="ttl">${t('speed_ttl')}</div>` +
-        SPEED.map(([, col, lab], i) => `<div><span class="sw" style="height:${[2, 2.5, 3, 4, 5, 6][i]}px;background:${col}"></span>${lab} km/h</div>`).join('') +
-        `<div><span class="sw" style="height:2px;background:${UNKNOWN}"></span>${t('unknown')}</div>` +
-        `<div class="note">${t('speed_note')}</div>`;
-    } else {
-      const col = CAT_COLOR[mode];
-      const samples = [[0.5, t('every2h')], [1, '1' + t('perh')], [2, '2' + t('perh')], [4, '4' + t('perh')], [8, '8' + t('perh')]];
-      if (mode === 'sb' || mode === 'rv') samples.push([16, '16' + t('perh')]);
-      const px = (v) => { const s = [[0, 0], [0.3, 1.3], [1, 2.4], [2, 4], [4, 7], [8, 11], [16, 15], [30, 19]]; for (let i = 1; i < s.length; i++) if (v <= s[i][0]) { const [a, wa] = s[i - 1], [b, wb] = s[i]; return wa + (wb - wa) * (v - a) / (b - a); } return 18; };
-      el.innerHTML = `<div class="ttl">${t('freq_ttl')}</div>` +
-        samples.map(([v, lab]) => `<div><span class="sw" style="height:${Math.max(1.5, px(v)).toFixed(1)}px;background:${col}"></span>${lab}</div>`).join('') +
-        `<div class="note">${t('width_note')}</div>`;
+      el.innerHTML = `<div class="ttl">${t('speed_ttl')}</div>` + speedRows([2, 2.5, 3, 4, 5, 6]) + `<div class="note">${t('speed_note')}</div>`;
+      return;
     }
+    const samples = [[0.5, t('every2h')], [1, '1' + t('perh')], [2, '2' + t('perh')], [4, '4' + t('perh')], [8, '8' + t('perh')]];
+    if (mode === 'sb' || mode === 'rv') samples.push([16, '16' + t('perh')]);
+    const px = (v) => { const s = [[0, 0], [0.3, 1.3], [1, 2.4], [2, 4], [4, 7], [8, 11], [16, 15], [30, 19]]; for (let i = 1; i < s.length; i++) if (v <= s[i][0]) { const [a, wa] = s[i - 1], [b, wb] = s[i]; return wa + (wb - wa) * (v - a) / (b - a); } return 18; };
+    el.innerHTML =
+      `<div class="ttl">${t('color_ttl')}</div><div class="legend-grid">${speedRows(null)}</div>` +
+      `<div class="ttl" style="margin-top:6px">${t('freq_ttl')}</div>` +
+      samples.map(([v, lab]) => `<div><span class="sw" style="height:${Math.max(1.5, px(v)).toFixed(1)}px;background:${INK2}"></span>${lab}</div>`).join('') +
+      `<div class="note">${t('width_note')}</div>`;
   }
 
   function renderMeta() {
@@ -520,7 +523,7 @@
     document.getElementById('collapse').addEventListener('click', () => document.getElementById('panel').classList.toggle('collapsed'));
 
     setupPopups();
-    setMode('speed');
+    setMode('fv');
     applyClosureFilter();
   }
 })();

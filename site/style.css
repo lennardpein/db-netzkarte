@@ -6,8 +6,8 @@
   --muted: #8a8983;
   --hair: #e1e0d9;
   --accent: #2a78d6;
-  --critical: #d03b3b;
-  --serious: #ec835a;
+  --critical: #7b2cbf;
+  --serious: #a77de0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
 }
 
@@ -96,3 +96,8 @@ footer a { color: var(--accent); }
   .maplibregl-ctrl-bottom-right { bottom: 60px; }
 }
 #closure-list li.postponed { border-left-style: dashed; color: var(--ink-2); }
+.legend-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; }
+.legend-grid > div { display: flex; align-items: center; gap: 6px; }
+.legend-grid .sw { width: 22px; }
+.legend > div.legend-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; }
+.legend > div.ttl { display: block; }
