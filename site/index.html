@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DB Netzkarte – Geschwindigkeit, Takt & Baustellen</title>
+  <meta name="description" content="Interaktive Karte des deutschen Eisenbahnnetzes: Höchstgeschwindigkeit, ICE- und Regionalverkehrstakt, geplante Sperrungen und Generalsanierungen.">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23d03b3b'/><path d='M7 22h18M9 22l3-12h8l3 12' stroke='white' stroke-width='2.5' fill='none'/></svg>">
+</head>
+<body>
+  <div id="map" role="application" aria-label="Karte des Bahnnetzes"></div>
+
+  <aside id="panel">
+    <header>
+      <div class="title-row">
+        <h1 data-i18n="title">DB Netzkarte</h1>
+        <div class="lang" role="group" aria-label="Sprache / Language">
+          <button data-lang="de">DE</button><button data-lang="en">EN</button>
+        </div>
+        <button id="collapse" aria-label="Panel ein-/ausklappen">▾</button>
+      </div>
+      <p class="sub" data-i18n="subtitle"></p>
+    </header>
+
+    <div id="panel-body">
+      <section>
+        <h2 data-i18n="layer">Ebene</h2>
+        <div class="modes" role="radiogroup">
+          <label><input type="radio" name="mode" value="speed" checked> <span data-i18n="m_speed"></span></label>
+          <label><input type="radio" name="mode" value="ice"> <span data-i18n="m_ice"></span></label>
+          <label><input type="radio" name="mode" value="fv"> <span data-i18n="m_fv"></span></label>
+          <label><input type="radio" name="mode" value="rv"> <span data-i18n="m_rv"></span></label>
+          <label><input type="radio" name="mode" value="sb"> <span data-i18n="m_sb"></span></label>
+        </div>
+        <div id="legend" class="legend" aria-live="polite"></div>
+      </section>
+
+      <section>
+        <h2 data-i18n="overlays">Zusatzebenen</h2>
+        <label class="chk"><input type="checkbox" id="ov-closures" checked> <span data-i18n="ov_closures"></span></label>
+        <label class="chk"><input type="checkbox" id="ov-stations" checked> <span data-i18n="ov_stations"></span></label>
+        <label class="chk"><input type="checkbox" id="ov-construction"> <span data-i18n="ov_construction"></span></label>
+        <label class="chk"><input type="checkbox" id="ov-minor" checked> <span data-i18n="ov_minor"></span></label>
+      </section>
+
+      <section id="closure-section">
+        <h2 data-i18n="closures">Baustellen & Sperrungen</h2>
+        <div class="time-row">
+          <label class="chk"><input type="checkbox" id="cl-all"> <span data-i18n="cl_all"></span></label>
+          <output id="month-label"></output>
+        </div>
+        <input type="range" id="month" min="0" max="155" step="1" aria-label="Monat">
+        <div class="range-ticks"><span>2024</span><span>2027</span><span>2030</span><span>2033</span><span>2036</span></div>
+        <div class="legend closure-legend">
+          <div><span class="sw-line full"></span><span data-i18n="cl_full"></span></div>
+          <div><span class="sw-line partial"></span><span data-i18n="cl_partial"></span></div>
+          <div><span class="sw-line done"></span><span data-i18n="cl_done"></span></div>
+        </div>
+        <ul id="closure-list"></ul>
+      </section>
+
+      <footer>
+        <p id="meta"></p>
+        <p data-i18n-html="sources"></p>
+        <p data-i18n="method" class="muted"></p>
+      </footer>
+    </div>
+  </aside>
+
+  <script src="vendor/maplibre-gl.js"></script>
+  <script src="vendor/pmtiles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

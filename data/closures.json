@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "riedbahn-frankfurt-mannheim",
+    "name": "Frankfurt – Mannheim (Riedbahn)",
+    "program": "Generalsanierung",
+    "status": "completed",
+    "start": "2024-07-15",
+    "end": "2024-12-14",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      4010
+    ],
+    "via": [
+      "Frankfurt(Main) Stadion",
+      "Groß Gerau-Dornberg",
+      "Gernsheim",
+      "Biblis",
+      "Mannheim-Waldhof"
+    ],
+    "notes": "Erste Generalsanierung, Vollsperrung Frankfurt Stadion – Mannheim-Waldhof. Wiederinbetriebnahme mit Einschränkungen am 14.12.2024; Zielzustand (u.a. ETCS) laut Wikipedia erst am 30.04.2026 weitgehend erreicht. Kosten ca. 1,5 Mrd. €.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://de.wikipedia.org/wiki/Bahnstrecke_Mannheim%E2%80%93Frankfurt_am_Main"
+    ]
+  },
+  {
+    "id": "emmerich-oberhausen",
+    "name": "Emmerich – Oberhausen",
+    "program": "Generalsanierung",
+    "status": "completed",
+    "start": "2025-02-15",
+    "end": "2025-12-13",
+    "date_precision": "day",
+    "closure_type": "partial",
+    "db_lines": [
+      2270
+    ],
+    "via": [
+      "Emmerich",
+      "Rees-Empel",
+      "Wesel",
+      "Voerde(Niederrhein)",
+      "Dinslaken",
+      "Oberhausen Hbf"
+    ],
+    "notes": "Keine durchgehende Vollsperrung (Betuwe-Güterverkehr): abwechselnd Vollsperrungen und eingleisiger Betrieb Wesel – Friedrichsfeld. DB nennt Generalsanierung Feb.–Dez. 2025 als abgeschlossen; die übergeordnete Ausbau-Bauphase (3. Gleis) lief vom 01.11.2024 bis 17.05.2026 (Wikipedia-Korridortabelle nennt 17.05.2026 als Ende). Enddatum 13.12.2025 ist der Plan-Termin. 2027 weitere kurze Sperrungen für den Ausbau.",
+    "sources": [
+      "https://korridorsanierung-nrw.deutschebahn.com/korridore/emmerich-oberhausen.html",
+      "https://de.wikipedia.org/wiki/Bahnstrecke_Oberhausen%E2%80%93Arnhem",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "hamburg-berlin",
+    "name": "Hamburg – Berlin",
+    "program": "Generalsanierung",
+    "status": "completed",
+    "start": "2025-08-01",
+    "end": "2026-06-14",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      6100
+    ],
+    "via": [
+      "Hamburg Hbf",
+      "Büchen",
+      "Hagenow Land",
+      "Ludwigslust",
+      "Wittenberge",
+      "Berlin-Spandau"
+    ],
+    "notes": "Vollsperrung seit 01.08.2025. Geplante Wiedereröffnung am 30.04.2026 wurde am 16.02.2026 abgesagt. Teilinbetriebnahme Hamburg – Hagenow Land ab 15.05.2026, vollständige Öffnung am 14.06.2026 (Güterverkehr ab Vorabend). ICE wurden über Uelzen/Stendal umgeleitet. Nacharbeiten mit kurzen Sperrungen im Herbst 2026.",
+    "sources": [
+      "https://hamburg-berlin.deutschebahn.com/",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "hagen-wuppertal-koeln",
+    "name": "Hagen – Wuppertal – Köln",
+    "program": "Generalsanierung",
+    "status": "completed",
+    "start": "2026-02-06",
+    "end": "2026-07-10",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Hagen Hbf",
+      "Schwelm",
+      "Wuppertal Hbf",
+      "Solingen Hbf",
+      "Leichlingen",
+      "Opladen",
+      "Köln-Mülheim"
+    ],
+    "notes": "Vollsperrung der Fernbahn 06.02.–10.07.2026, Inbetriebnahme 10.07.2026. Anschließende S-Bahn-Sperrungen gehören nicht mehr zur Korridorsanierung. Restarbeiten an Stationen mit erneuter S-Bahn-Sperrung 15.10.–10.12.2027.",
+    "sources": [
+      "https://korridorsanierung-nrw.deutschebahn.com/korridore/hagen-wuppertal-koeln.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "nuernberg-regensburg",
+    "name": "Nürnberg – Regensburg",
+    "program": "Generalsanierung",
+    "status": "completed",
+    "start": "2026-02-06",
+    "end": "2026-07-31",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      5850
+    ],
+    "via": [
+      "Nürnberg Hbf",
+      "Feucht",
+      "Neumarkt(Oberpf)",
+      "Parsberg",
+      "Beratzhausen",
+      "Regensburg Hbf"
+    ],
+    "notes": "Korridor Regensburg – Nürnberg Reichswald. Geplante Wiedereröffnung am 10.07.2026 wurde am 07.07.2026 um drei Wochen auf 31.07.2026 verschoben; ab 01.08.2026 wieder alle Züge. Startdatum 06.02.2026 laut Wikipedia; DB-Seite sagt nur 'seit Februar'.",
+    "sources": [
+      "https://korridorsanierung-bayern.deutschebahn.com/strecken/nuernberg-regensburg.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "obertraubling-passau",
+    "name": "Obertraubling – Passau",
+    "program": "Generalsanierung",
+    "status": "completed",
+    "start": "2026-06-14",
+    "end": "2026-12-12",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      5600
+    ],
+    "via": [
+      "Obertraubling",
+      "Straubing",
+      "Plattling",
+      "Osterhofen(Niederbay)",
+      "Vilshofen(Niederbay)",
+      "Passau Hbf"
+    ],
+    "notes": "Wiederaufnahme schrittweise ab 13.12.2026 (Fahrplanwechsel). Ersatzbusse unterstützend bis mindestens 16.12.2026; Fernverkehr Nürnberg – Wien wieder regulär ab 28.12.2026. Gäubodenbahn-Abzweig Geiselhöring – Straubing/Bogen erst Ende Februar 2027. Kostenrahmen 1,3 Mrd. € unterschritten.",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-muenchen-de/aktuell/presseinformationen/DB-schliesst-Korridorsanierung-Obertraubling-Passau-puenktlich-und-im-Kostenrahmen-ab-14115338",
+      "https://korridorsanierung-bayern.deutschebahn.com/strecken/obertraubling-passau.html",
+      "https://korridorsanierung.db-ersatzverkehr.de/",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "troisdorf-wiesbaden-rechte-rheinstrecke",
+    "name": "Troisdorf – Koblenz – Wiesbaden (Rechte Rheinstrecke)",
+    "program": "Generalsanierung",
+    "status": "completed",
+    "start": "2026-07-10",
+    "end": "2026-12-12",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      2324,
+      3507
+    ],
+    "via": [
+      "Troisdorf",
+      "Bonn-Beuel",
+      "Neuwied",
+      "Niederlahnstein",
+      "Rüdesheim(Rhein)",
+      "Wiesbaden Hbf"
+    ],
+    "notes": "Zwei Korridore (Troisdorf – Koblenz/Unkel und Koblenz – Wiesbaden) gemeinsam saniert. Güterverkehr ab 12.12.2026, Personenverkehr ab 13.12.2026; SEV noch einige Tage zusätzlich. Nicht alle Arbeiten abgeschlossen: Stellwerke Neuwied, Engers, Koblenz-Ehrenbreitstein, Niederlahnstein gehen erst im Juli 2027 final in Betrieb. Kosten 1,6 Mrd. €.",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/DB-schliesst-Korridorsanierung-zwischen-Troisdorf-und-Wiesbaden-puenktlich-und-im-Kostenrahmen-ab-14115350",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "lehrte-berlin",
+    "name": "Lehrte (Hannover) – Berlin",
+    "program": "Generalsanierung",
+    "status": "ongoing",
+    "start": "2026-10-02",
+    "end": "2027-12-11",
+    "date_precision": "day",
+    "closure_type": "partial",
+    "db_lines": [
+      6185,
+      6107
+    ],
+    "via": [
+      "Lehrte",
+      "Fallersleben",
+      "Wolfsburg Hbf",
+      "Stendal Hbf",
+      "Rathenow",
+      "Berlin-Spandau"
+    ],
+    "notes": "Abschnittsweise Sperrungen in 4 Bauphasen: A 02.10.–12.12.2026 Totalsperrung Fallersleben – Berlin-Spandau (abgeschlossen); B Dez. 2026 – Okt. 2027 abschnittsweise eingleisig über die Lehrter Stammbahn; C 05.02.–09.07.2027 Totalsperrung Lehrte – Fallersleben; D 15./16.10.–11.12.2027 erneut Totalsperrung Fallersleben – Berlin-Spandau. ICE Berlin – Hannover über Magdeburg/Braunschweig, +60 bis 80 min. Ende-Datum: DB-Projektseite 11.12.2027 (andere Quellen: 10.12.2027).",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Korridorsanierung-Lehrte-Berlin-Ab-Oktober-startet-erste-Phase-der-Bauarbeiten-13951814",
+      "https://lehrte-berlin.deutschebahn.com/",
+      "https://korridorsanierung.db-ersatzverkehr.de/ersatzverkehr/Generalsanierungen/Lehrte-Berlin",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://www.inside-digital.de/news/bahn-baustellen-2027-ice-strecken-gesperrt"
+    ]
+  },
+  {
+    "id": "rosenheim-salzburg",
+    "name": "Rosenheim – Freilassing (– Salzburg)",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2027-02-07",
+    "end": "2027-07-09",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      5703
+    ],
+    "via": [
+      "Rosenheim",
+      "Bad Endorf",
+      "Prien am Chiemsee",
+      "Traunstein",
+      "Freilassing"
+    ],
+    "notes": "Kein Personenverkehr Rosenheim – Freilassing vom 07.02. (abends) bis 09.07.2027 (Start ursprünglich 05.02.; ÖBB/inside-digital nennen 08.02.). Freilassing – Salzburg fährt weiter. Railjets München – Wien über Passau ohne Halt Salzburg; München – Salzburg alle 2 h über Mühldorf; über 70 Busse auf 9 Linien als SEV.",
+    "sources": [
+      "https://korridorsanierung-bayern.deutschebahn.com/strecken/rosenheim-salzburg.html",
+      "https://korridorsanierung.db-ersatzverkehr.de/ersatzverkehr/Korridorsanierungen/Rosenheim-Salzburg",
+      "https://www.oebb.at/de/fahrplan/baustelleninformation/bauarbeiten-deutsche-bahn/bauarbeiten-deutsche-bahn-2027",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://bahnpedia.de/bahn-baustellen-2027/"
+    ]
+  },
+  {
+    "id": "hanau-fulda-kinzigtal",
+    "name": "Hanau – Fulda (Kinzigtal)",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2027-08-13",
+    "end": "2028-02-04",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      3600
+    ],
+    "via": [
+      "Langenselbold",
+      "Gelnhausen",
+      "Wächtersbach",
+      "Bad Soden-Salmünster",
+      "Schlüchtern",
+      "Flieden",
+      "Fulda"
+    ],
+    "notes": "Nachträglich ins Programm aufgenommen. Sperrung laut DB zwischen Fulda und Langenselbold (Projektseite nennt Gelnhausen – Fulda-Bronnzell). Fernverkehr umgeleitet, Berlin – Frankfurt-Sprinter entfallen, ICE Frankfurt – Hamburg ca. +40 min; SEV v.a. Langenselbold – Fulda.",
+    "sources": [
+      "https://kinzigtal.deutschebahn.com/",
+      "https://kinzigtal.deutschebahn.com/das-projekt/fulda-hanau.html",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://bahnpedia.de/bahn-baustellen-2027/",
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065560"
+    ]
+  },
+  {
+    "id": "hagen-unna-hamm",
+    "name": "Hagen – Unna – Hamm",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2028-01-21",
+    "end": "2028-06-23",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Hagen Hbf",
+      "Schwerte(Ruhr)",
+      "Unna",
+      "Hamm(Westf)Hbf"
+    ],
+    "notes": "Jahr 2028 im BMV-Plan vom 09.10.2026 bestätigt; Tagesdaten aus DB-Zeitplan (Wikipedia). Vorarbeiten mit Vollsperrung bereits 14.05.–09.07.2027 (siehe eigener Eintrag).",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "koeln-koblenz-linke-rheinstrecke",
+    "name": "Köln (Hürth-Kalscheuren) – Koblenz (Linke Rheinstrecke)",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2028-02-04",
+    "end": "2028-07-07",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      2630
+    ],
+    "via": [
+      "Hürth-Kalscheuren",
+      "Bonn Hbf",
+      "Remagen",
+      "Andernach",
+      "Koblenz Hbf"
+    ],
+    "notes": "Jahr 2028 im BMV-Plan bestätigt; Tagesdaten aus DB-Zeitplan (Wikipedia). Der ursprünglich gekoppelte Abschnitt Koblenz – Mainz wurde nach 2031 verschoben.",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "muenchen-rosenheim-etappe-1",
+    "name": "München – Rosenheim (1. Etappe)",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2028-02-25",
+    "end": "2028-04-21",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      5510
+    ],
+    "via": [
+      "München Ost",
+      "Grafing Bahnhof",
+      "Aßling(Oberbay)",
+      "Ostermünchen",
+      "Rosenheim"
+    ],
+    "notes": "Ca. achtwöchige Sperrung im Frühjahr 2028; laut bayerischem Verkehrsminister keine vollwertige Generalsanierung. 2. Etappe 2031. Tagesdaten laut Wikipedia.",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "luebeck-hamburg",
+    "name": "Lübeck – Hamburg",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2028-06-23",
+    "end": "2028-12-09",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      1120
+    ],
+    "via": [
+      "Lübeck Hbf",
+      "Reinfeld(Holst)",
+      "Bad Oldesloe",
+      "Ahrensburg",
+      "Hamburg Hbf"
+    ],
+    "notes": "War 2025 verschoben (ursprünglich 2. Hj. 2027); Jahr 2028 im BMV-Plan vom 09.10.2026 bestätigt. Tagesdaten laut Wikipedia.",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "hamburg-hannover",
+    "name": "Hamburg – Hannover",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2029-01-05",
+    "end": "2029-06-22",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      1710
+    ],
+    "via": [
+      "Hamburg-Harburg",
+      "Lüneburg",
+      "Uelzen",
+      "Celle",
+      "Hannover Hbf"
+    ],
+    "notes": "Jahr 2029 im BMV-Plan bestätigt; Tagesdaten laut Wikipedia (DB-Zeitplan).",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "wuerzburg-treuchtlingen",
+    "name": "Würzburg – Ansbach – Treuchtlingen",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2029-01-05",
+    "end": "2029-06-22",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Würzburg Hbf",
+      "Ochsenfurt",
+      "Steinach(b Rothenburg)",
+      "Ansbach",
+      "Gunzenhausen",
+      "Treuchtlingen"
+    ],
+    "notes": "Jahr 2029 im BMV-Plan bestätigt; Tagesdaten laut Wikipedia (DB-Zeitplan).",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "koeln-aachen",
+    "name": "Köln – Aachen",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2029-06-22",
+    "end": "2029-12-07",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      2600
+    ],
+    "via": [
+      "Köln Hbf",
+      "Horrem",
+      "Düren",
+      "Eschweiler Hbf",
+      "Aachen Hbf"
+    ],
+    "notes": "Jahr 2029 im BMV-Plan bestätigt; Tagesdaten laut Wikipedia (DB-Zeitplan).",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "magdeburg-stendal",
+    "name": "Magdeburg – Stendal",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2030-01-11",
+    "end": "2030-06-28",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Magdeburg Hbf",
+      "Wolmirstedt",
+      "Tangerhütte",
+      "Stendal Hbf"
+    ],
+    "notes": "Jahr 2030 im BMV-Plan bestätigt; Tagesdaten laut Wikipedia (DB-Zeitplan).",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "uelzen-stendal",
+    "name": "Uelzen – Stendal",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2030-06-28",
+    "end": "2030-12-13",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Uelzen",
+      "Wieren",
+      "Salzwedel",
+      "Stendal Hbf"
+    ],
+    "notes": "Jahr 2030 im BMV-Plan bestätigt; Tagesdaten laut Wikipedia (DB-Zeitplan).",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "lehrte-gross-gleidingen",
+    "name": "Lehrte – Groß Gleidingen (– Braunschweig)",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2031-01-10",
+    "end": "2031-06-27",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Lehrte",
+      "Sehnde",
+      "Vechelde",
+      "Braunschweig Hbf"
+    ],
+    "notes": "Jahr 2031 im BMV-Plan bestätigt; Tagesdaten laut Wikipedia. Groß Gleidingen ist ein Abzweig westlich von Braunschweig (kein Personenbahnhof).",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "muenchen-rosenheim-etappe-2",
+    "name": "München – Rosenheim (2. Etappe)",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2031",
+    "end": "2031",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [
+      5510
+    ],
+    "via": [
+      "München Ost",
+      "Grafing Bahnhof",
+      "Aßling(Oberbay)",
+      "Ostermünchen",
+      "Rosenheim"
+    ],
+    "notes": "2. Etappe 2031 laut BMV (09.10.2026); laut Wikipedia bis zu 16-wöchige Sperrung im 1. Halbjahr 2031.",
+    "sources": [
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html"
+    ]
+  },
+  {
+    "id": "bremen-bremerhaven",
+    "name": "Bremen – Bremerhaven",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": null,
+    "end": null,
+    "date_precision": "unknown",
+    "closure_type": "full",
+    "db_lines": [
+      1740
+    ],
+    "via": [
+      "Bremen Hbf",
+      "Bremen-Burg",
+      "Osterholz-Scharmbeck",
+      "Lübberstedt",
+      "Bremerhaven Hbf"
+    ],
+    "notes": "Im 5-Punkte-Plan von BMV/DB InfraGO (09.10.2026) auf unbestimmte Zeit nach 2031 verschoben; kein neuer Termin. Priorisierung ab 2032 soll 2027 erfolgen. Ursprünglich 09.07.–11.12.2027. Stattdessen 2027 gebündelte Arbeiten mit überwiegend eingleisigem Betrieb (siehe eigener Eintrag).",
+    "sources": [
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html",
+      "https://www.ad-hoc-news.de/politik/bahn-verschiebt-generalsanierungen-nur-13-strecken-bis-2031/70279467",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://bahnpedia.de/bahn-baustellen-2027/"
+    ]
+  },
+  {
+    "id": "koblenz-mainz-linke-rheinstrecke",
+    "name": "Koblenz – Mainz (Linke Rheinstrecke)",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": null,
+    "end": null,
+    "date_precision": "unknown",
+    "closure_type": "full",
+    "db_lines": [
+      3510
+    ],
+    "via": [
+      "Koblenz Hbf",
+      "Boppard Hbf",
+      "Oberwesel",
+      "Bingen(Rhein)Hbf",
+      "Mainz Hbf"
+    ],
+    "notes": "Im 5-Punkte-Plan von BMV/DB InfraGO (09.10.2026) auf unbestimmte Zeit nach 2031 verschoben; kein neuer Termin. Priorisierung ab 2032 soll 2027 erfolgen. Ursprünglich 04.02.–07.07.2028.",
+    "sources": [
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html",
+      "https://www.ad-hoc-news.de/politik/bahn-verschiebt-generalsanierungen-nur-13-strecken-bis-2031/70279467",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "forbach-saarbruecken-ludwigshafen",
+    "name": "Forbach – Saarbrücken – Ludwigshafen",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": null,
+    "end": null,
+    "date_precision": "unknown",
+    "closure_type": "full",
+    "db_lines": [
+      3280
+    ],
+    "via": [
+      "Forbach",
+      "Saarbrücken Hbf",
+      "Homburg(Saar)Hbf",
+      "Kaiserslautern Hbf",
+      "Neustadt(Weinstr)Hbf",
+      "Ludwigshafen(Rh)Hbf"
+    ],
+    "notes": "Im 5-Punkte-Plan von BMV/DB InfraGO (09.10.2026) auf unbestimmte Zeit nach 2031 verschoben; kein neuer Termin. Priorisierung ab 2032 soll 2027 erfolgen. Ursprünglich 22.06.–08.12.2029.",
+    "sources": [
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html",
+      "https://www.ad-hoc-news.de/politik/bahn-verschiebt-generalsanierungen-nur-13-strecken-bis-2031/70279467",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "stuttgart-ulm-filstalbahn",
+    "name": "Stuttgart – Ulm (Filstalbahn)",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": null,
+    "end": null,
+    "date_precision": "unknown",
+    "closure_type": "full",
+    "db_lines": [
+      4700
+    ],
+    "via": [
+      "Stuttgart Hbf",
+      "Plochingen",
+      "Göppingen",
+      "Geislingen(Steige)",
+      "Ulm Hbf"
+    ],
+    "notes": "Im 5-Punkte-Plan von BMV/DB InfraGO (09.10.2026) auf unbestimmte Zeit nach 2031 verschoben; kein neuer Termin. Priorisierung ab 2032 soll 2027 erfolgen. Ursprünglich 11.01.–28.06.2030.",
+    "sources": [
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html",
+      "https://www.ad-hoc-news.de/politik/bahn-verschiebt-generalsanierungen-nur-13-strecken-bis-2031/70279467",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "frankfurt-heidelberg",
+    "name": "Frankfurt – Heidelberg (Main-Neckar-Bahn)",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": null,
+    "end": null,
+    "date_precision": "unknown",
+    "closure_type": "full",
+    "db_lines": [
+      3601
+    ],
+    "via": [
+      "Frankfurt(Main)Hbf",
+      "Darmstadt Hbf",
+      "Bensheim",
+      "Weinheim(Bergstr)Hbf",
+      "Heidelberg Hbf"
+    ],
+    "notes": "Im 5-Punkte-Plan von BMV/DB InfraGO (09.10.2026) auf unbestimmte Zeit nach 2031 verschoben; kein neuer Termin. Priorisierung ab 2032 soll 2027 erfolgen. Ursprünglich 28.06.–14.12.2030 (davor schon 2025 von 2027 verschoben).",
+    "sources": [
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html",
+      "https://www.ad-hoc-news.de/politik/bahn-verschiebt-generalsanierungen-nur-13-strecken-bis-2031/70279467",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "mannheim-karlsruhe",
+    "name": "Mannheim – Karlsruhe",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": null,
+    "end": null,
+    "date_precision": "unknown",
+    "closure_type": "full",
+    "db_lines": [
+      4000
+    ],
+    "via": [
+      "Mannheim Hbf",
+      "Schwetzingen",
+      "Hockenheim",
+      "Graben-Neudorf",
+      "Karlsruhe Hbf"
+    ],
+    "notes": "Im 5-Punkte-Plan von BMV/DB InfraGO (09.10.2026) auf unbestimmte Zeit nach 2031 verschoben; kein neuer Termin. Priorisierung ab 2032 soll 2027 erfolgen. Ursprünglich 10.01.–27.06.2031.",
+    "sources": [
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html",
+      "https://www.ad-hoc-news.de/politik/bahn-verschiebt-generalsanierungen-nur-13-strecken-bis-2031/70279467",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "bremen-hamburg",
+    "name": "Bremen – Hamburg-Harburg",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": null,
+    "end": null,
+    "date_precision": "unknown",
+    "closure_type": "full",
+    "db_lines": [
+      2200
+    ],
+    "via": [
+      "Bremen Hbf",
+      "Ottersberg(Han)",
+      "Rotenburg(Wümme)",
+      "Tostedt",
+      "Buchholz(Nordheide)",
+      "Hamburg-Harburg"
+    ],
+    "notes": "Im 5-Punkte-Plan von BMV/DB InfraGO (09.10.2026) auf unbestimmte Zeit nach 2031 verschoben; kein neuer Termin. Priorisierung ab 2032 soll 2027 erfolgen. Ursprünglich 27.06.–13.12.2031.",
+    "sources": [
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html",
+      "https://www.ad-hoc-news.de/politik/bahn-verschiebt-generalsanierungen-nur-13-strecken-bis-2031/70279467",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "wuerzburg-nuernberg",
+    "name": "Würzburg – Nürnberg",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": null,
+    "end": null,
+    "date_precision": "unknown",
+    "closure_type": "full",
+    "db_lines": [
+      5910
+    ],
+    "via": [
+      "Würzburg Hbf",
+      "Kitzingen",
+      "Neustadt(Aisch)Bahnhof",
+      "Fürth(Bay)Hbf",
+      "Nürnberg Hbf"
+    ],
+    "notes": "Im 5-Punkte-Plan von BMV/DB InfraGO (09.10.2026) auf unbestimmte Zeit nach 2031 verschoben; kein neuer Termin. Priorisierung ab 2032 soll 2027 erfolgen. Ursprünglich 27.06.–13.12.2031.",
+    "sources": [
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html",
+      "https://www.ad-hoc-news.de/politik/bahn-verschiebt-generalsanierungen-nur-13-strecken-bis-2031/70279467",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "bebra-fulda",
+    "name": "Bebra – Fulda",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2032",
+    "end": "2032",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [
+      3600
+    ],
+    "via": [
+      "Bebra",
+      "Bad Hersfeld",
+      "Hünfeld",
+      "Fulda"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 09.01.–25.06.2032. Nicht zu verwechseln mit der 14-wöchigen Sperrung 2027 (eigener Eintrag).",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "bebra-erfurt",
+    "name": "Bebra – Erfurt",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2032",
+    "end": "2032",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [
+      6340
+    ],
+    "via": [
+      "Bebra",
+      "Gerstungen",
+      "Eisenach",
+      "Gotha",
+      "Erfurt Hbf"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 09.01.–25.06.2032.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "muenster-recklinghausen",
+    "name": "Münster – Recklinghausen",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2032",
+    "end": "2032",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [
+      2200
+    ],
+    "via": [
+      "Münster(Westf)Hbf",
+      "Dülmen",
+      "Haltern am See",
+      "Recklinghausen Hbf"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 25.06.–10.12.2032. Korridorende laut Wikipedia: Recklinghausen Süd.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "weddel-magdeburg",
+    "name": "Weddel (Braunschweig) – Magdeburg",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2032",
+    "end": "2032",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Weddel",
+      "Helmstedt",
+      "Eilsleben",
+      "Magdeburg Hbf"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 25.06.–10.12.2032. Weddel ist ein Betriebsbahnhof östlich von Braunschweig.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "bremen-osnabrueck",
+    "name": "Bremen – Osnabrück",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2033",
+    "end": "2033",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [
+      2200
+    ],
+    "via": [
+      "Bremen Hbf",
+      "Twistringen",
+      "Diepholz",
+      "Osnabrück Hbf"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 07.01.–24.06.2033.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "osnabrueck-muenster",
+    "name": "Osnabrück – Münster",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2033",
+    "end": "2033",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [
+      2200
+    ],
+    "via": [
+      "Osnabrück Hbf",
+      "Lengerich(Westf)",
+      "Münster(Westf)Hbf"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 07.01.–24.06.2033.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "hamm-dortmund-duisburg-koeln",
+    "name": "Hamm – Dortmund – Duisburg – Köln",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2033",
+    "end": "2033",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [
+      2650
+    ],
+    "via": [
+      "Hamm(Westf)Hbf",
+      "Dortmund Hbf",
+      "Essen Hbf",
+      "Duisburg Hbf",
+      "Düsseldorf Hbf",
+      "Köln Hbf"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 24.06.–09.12.2033 (ursprünglich 2. Hj. 2027).",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "bremen-rotenburg-wunstorf",
+    "name": "Bremen/Rotenburg – Verden – Wunstorf",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2034",
+    "end": "2034",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Bremen Hbf",
+      "Verden(Aller)",
+      "Nienburg(Weser)",
+      "Wunstorf"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 06.01.–23.06.2034. Korridor umfasst auch den Ast Rotenburg(Wümme) – Verden.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "kassel-friedberg",
+    "name": "Kassel – Friedberg (Main-Weser-Bahn)",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2034",
+    "end": "2034",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [
+      3900
+    ],
+    "via": [
+      "Kassel Hbf",
+      "Treysa",
+      "Marburg(Lahn)",
+      "Gießen",
+      "Friedberg(Hess)"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 23.06.–08.12.2034.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "ulm-augsburg",
+    "name": "Ulm – Augsburg",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2034",
+    "end": "2034",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [
+      5302
+    ],
+    "via": [
+      "Ulm Hbf",
+      "Günzburg",
+      "Dinkelscherben",
+      "Augsburg Hbf"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 23.06.–08.12.2034.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "minden-wunstorf",
+    "name": "Minden – Wunstorf",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2035",
+    "end": "2035",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [
+      1700
+    ],
+    "via": [
+      "Minden(Westf)",
+      "Bückeburg",
+      "Stadthagen",
+      "Haste",
+      "Wunstorf"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 05.01.–22.06.2035.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "nordstemmen-goettingen",
+    "name": "Nordstemmen – Göttingen",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2035",
+    "end": "2035",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Nordstemmen",
+      "Elze(Han)",
+      "Alfeld(Leine)",
+      "Kreiensen",
+      "Northeim(Han)",
+      "Göttingen"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 22.06.–07.12.2035.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "flensburg-neumuenster-hamburg",
+    "name": "Flensburg – Neumünster – Hamburg",
+    "program": "Generalsanierung",
+    "status": "planned",
+    "start": "2036",
+    "end": "2036",
+    "date_precision": "year",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Flensburg",
+      "Schleswig",
+      "Rendsburg",
+      "Neumünster",
+      "Elmshorn",
+      "Hamburg Hbf"
+    ],
+    "notes": "Termin aus dem DB-Zeitplan von 2025. Laut BMV/DB (09.10.2026) wird die Reihenfolge ab 2032 im Jahr 2027 neu priorisiert; Datum daher unsicher, nur Jahresgenauigkeit angegeben. Alter Plan: 11.01.–27.06.2036. Nachträglich ins Programm aufgenommen.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz",
+      "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/094-bilger-korridorsanierungen.html"
+    ]
+  },
+  {
+    "id": "siegstrecke-hennef-siegen-2027",
+    "name": "Hennef – Siegen (Siegstrecke)",
+    "program": "Other major closure",
+    "status": "ongoing",
+    "start": "2026-12-13",
+    "end": "2027-07-09",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      2651
+    ],
+    "via": [
+      "Hennef(Sieg)",
+      "Eitorf",
+      "Au(Sieg)",
+      "Wissen(Sieg)",
+      "Betzdorf(Sieg)",
+      "Siegen Hbf"
+    ],
+    "notes": "Vollsperrung, teils bis Troisdorf/Siegburg ausgedehnt. Gleise, Weichen, Brücken, Stationen, Bahnübergänge, Tunnelinspektionen.",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200"
+    ]
+  },
+  {
+    "id": "koeln-hbf-estw-2027",
+    "name": "Köln Hbf (Stellwerks-Inbetriebnahme)",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-01-08",
+    "end": "2027-01-19",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Köln Messe/Deutz",
+      "Köln Hbf"
+    ],
+    "notes": "Köln Hbf für Fern- und Regionalverkehr gesperrt (Inbetriebnahme ESTW Köln Hbf); S-Bahn fährt, Köln Messe/Deutz Gl. 11/12 bleiben offen. Kürzer als die übrigen Einträge (12 Tage), aber Knotensperrung mit großer Wirkung.",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200"
+    ]
+  },
+  {
+    "id": "bebra-fulda-2027",
+    "name": "Bebra – Fulda (Gleis- und Weichenerneuerung)",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-02-05",
+    "end": "2027-05-14",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      3600
+    ],
+    "via": [
+      "Bebra",
+      "Bad Hersfeld",
+      "Hünfeld",
+      "Fulda"
+    ],
+    "notes": "14 Wochen Vollsperrung auf 54 km, 46 Weichen, ca. 40 km Gleis, EÜ Mühlgraben (ca. 94 Mio. €). Berlin – Frankfurt-Sprinter entfallen; ICE Frankfurt – Erfurt ca. +45 min, Umleitung über Kassel bzw. Schweinfurt. SEV für RE5, RE50, RB5.",
+    "sources": [
+      "https://www.hessenschau.de/wirtschaft/deutsche-bahn-sperrt-bahnstrecke-bebra---fulda-fuer-mehrere-monate-v2,bahn-bauarbeiten-fulda-bebra-100.html",
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065560",
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-berlin-de/aktuell/presseinformationen/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen--14065460",
+      "https://www.inside-digital.de/news/bahn-baustellen-2027-ice-strecken-gesperrt"
+    ]
+  },
+  {
+    "id": "wanne-eickel-muenster-2027",
+    "name": "Wanne-Eickel – Recklinghausen – Münster",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-02-05",
+    "end": "2027-05-14",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      2200
+    ],
+    "via": [
+      "Wanne-Eickel Hbf",
+      "Recklinghausen Hbf",
+      "Haltern am See",
+      "Dülmen",
+      "Münster(Westf)Hbf"
+    ],
+    "notes": "Vollsperrung Wanne-Eickel – Münster Hbf (Gleise, Stationen, Brücken, Oberleitung). Fernverkehrsfahrplan rechnet ab 06.02.2027. ICE-Sprinter Köln – Hamburg entfallen; IC Ostfriesland über Dortmund umgeleitet; stündlicher ICE Köln – Dortmund – Hamburg bleibt.",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200",
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-innerdeutsche-und-mehr-europaeische-Verbindungen-14065534",
+      "https://unser-bau.de/bau/infrastruktur-tiefbau/bahnbau/deutsche-bahn-plant-2027-massive-baustellen-zwischen-koeln-frankfurt-und-dem-ruhrgebiet/"
+    ]
+  },
+  {
+    "id": "neuss-krefeld-moers-oberhausen-2027",
+    "name": "Düsseldorf – Neuss – Krefeld – Moers – Oberhausen",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-02-05",
+    "end": "2027-05-14",
+    "date_precision": "day",
+    "closure_type": "partial",
+    "db_lines": [],
+    "via": [
+      "Düsseldorf Hbf",
+      "Neuss Hbf",
+      "Krefeld Hbf",
+      "Moers",
+      "Oberhausen West"
+    ],
+    "notes": "Vollsperrung Neuss – Krefeld – Moers – Oberhausen West; Fernbahngleis Neuss – Düsseldorf nur bis 30.04.2027 gesperrt (daher 'partial' für den Gesamtkorridor).",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200"
+    ]
+  },
+  {
+    "id": "neustrelitz-rostock-2027",
+    "name": "Neustrelitz – Rostock (und Berlin – Neustrelitz)",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-02-05",
+    "end": "2027-05-14",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Neustrelitz Hbf",
+      "Waren(Müritz)",
+      "Güstrow",
+      "Rostock Hbf"
+    ],
+    "notes": "Laut DB Sperrung Rostock – Neustrelitz 05.02.–14.05.2027; ODEG (RE 50) nennt dagegen Zugausfall bis 09.07.2027 (Konflikt ungeklärt). Zusätzlich Baustelle Berlin – Neustrelitz: ICE Berlin – Ostsee 06.02.–14.05.2027 über Schwerin, ca. +15 min.",
+    "sources": [
+      "https://www.nordkurier.de/regional/guestrow/ostsee-strecke-komplett-gesperrt-ab-februar-2027-monatelang-bus-statt-bahn-5023874",
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-berlin-de/aktuell/presseinformationen/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen--14065460",
+      "https://www.inside-digital.de/news/bahn-baustellen-2027-ice-strecken-gesperrt"
+    ]
+  },
+  {
+    "id": "sfs-koeln-rhein-main-2027",
+    "name": "Köln – Frankfurt (Schnellfahrstrecke Köln–Rhein/Main)",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-05-14",
+    "end": "2027-07-09",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      2690
+    ],
+    "via": [
+      "Köln Hbf",
+      "Siegburg/Bonn",
+      "Montabaur",
+      "Limburg Süd",
+      "Frankfurt(M) Flughafen Fernbf",
+      "Frankfurt(Main)Hbf"
+    ],
+    "notes": "Vollsperrung Köln Steinstraße – Frankfurt Flughafen inkl. Fernbahnhof Flughafen (Schienen, Weichen, Instandhaltung). Bauprogramm: 14.05.; Fahrplan: ab 15.05.2027. Nur stündlicher ICE nonstop Köln Messe/Deutz – Frankfurt Hbf übers Mittelrheintal (+75 min); ICE Schweiz/München – Hamburg via Bonn/Koblenz (+60 min); Busse für Siegburg/Bonn, Montabaur, Limburg Süd.",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200",
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065560",
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-innerdeutsche-und-mehr-europaeische-Verbindungen-14065534",
+      "https://unser-bau.de/bau/infrastruktur-tiefbau/bahnbau/deutsche-bahn-plant-2027-massive-baustellen-zwischen-koeln-frankfurt-und-dem-ruhrgebiet/"
+    ]
+  },
+  {
+    "id": "hagen-unna-hamm-vorarbeiten-2027",
+    "name": "Hagen – Unna – Hamm (Vorarbeiten Korridorsanierung)",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-05-14",
+    "end": "2027-07-09",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Hagen Hbf",
+      "Schwerte(Ruhr)",
+      "Unna",
+      "Hamm(Westf)Hbf"
+    ],
+    "notes": "Sperrung der Strecke für Vorarbeiten (Kabel, Brücken, Signale) zur Korridorsanierung 2028; parallel zur KRM-Sperrung.",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200"
+    ]
+  },
+  {
+    "id": "bremen-bremerhaven-2027",
+    "name": "Bremen – Bremerhaven (gebündelte Sanierung 2027)",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-07-09",
+    "end": "2027-12-11",
+    "date_precision": "day",
+    "closure_type": "partial",
+    "db_lines": [
+      1740
+    ],
+    "via": [
+      "Bremen Hbf",
+      "Bremen-Burg",
+      "Osterholz-Scharmbeck",
+      "Lübberstedt",
+      "Bremerhaven Hbf"
+    ],
+    "notes": "Ersatz für die nach 2031 verschobene Korridorsanierung: wochentags eingleisig, an Wochenenden Vollsperrung (Stand März 2026). DB-Projektseite sagt, die Planung werde aktuell überarbeitet; Daten unsicher (Enddatum auch als 12.12.2027 genannt). Vorarbeiten mit Einschränkungen ab Februar 2027.",
+    "sources": [
+      "https://www.butenunbinnen.de/nachrichten/bahnstrecke-sanierung-bremen-bremerhaven-100.html",
+      "https://bremen-bremerhaven.deutschebahn.com/",
+      "https://www.zdfheute.de/wirtschaft/bahn-sanierung-strecken-2031-100.html",
+      "https://de.wikipedia.org/wiki/Generalsanierung_Hochleistungsnetz"
+    ]
+  },
+  {
+    "id": "duisburg-dortmund-2027",
+    "name": "Duisburg – Essen – Bochum – Dortmund",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-07-10",
+    "end": "2027-10-15",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [
+      2650
+    ],
+    "via": [
+      "Duisburg Hbf",
+      "Mülheim(Ruhr)Hbf",
+      "Essen Hbf",
+      "Bochum Hbf",
+      "Dortmund Hbf"
+    ],
+    "notes": "Vollsperrung Fern- und S-Bahn-Gleise (Brücken, Gleise, Weichen, Lärmschutz, Oberleitung, RRX-Ausbau). DB-Bauprogramm nennt Start 15.07., Fahrplan 10.07.2027. Umleitung über Gelsenkirchen, Hamm oder Hagen; Zugausfälle. Gleichzeitig Rheine – Osnabrück gesperrt (ICE Amsterdam über Münster).",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200",
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-innerdeutsche-und-mehr-europaeische-Verbindungen-14065534",
+      "https://unser-bau.de/bau/infrastruktur-tiefbau/bahnbau/deutsche-bahn-plant-2027-massive-baustellen-zwischen-koeln-frankfurt-und-dem-ruhrgebiet/",
+      "https://koeln.t-online.de/region/koeln/id_101478316/bahn-fahrplan-2027-fuer-koeln-und-nrw-diese-strecken-werden-gestrichen.html"
+    ]
+  },
+  {
+    "id": "muenster-rheine-2027",
+    "name": "Münster – Rheine / Gronau",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-10-15",
+    "end": "2027-12-10",
+    "date_precision": "day",
+    "closure_type": "full",
+    "db_lines": [],
+    "via": [
+      "Münster(Westf)Hbf",
+      "Greven",
+      "Emsdetten",
+      "Rheine"
+    ],
+    "notes": "Vollsperrung Münster – Rheine/Gronau (Gleise, Weichen, Brücken, Stationen). Fahrplan: 16.10.–11.12.2027. IC Ostfriesland – Münster – Köln entfällt komplett.",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/Bauprojekte-im-Westen/Bauen-2027-in-Nordrhein-Westfalen-14108200",
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Fahrplan-2027-stabile-Preise-neue-innerdeutsche-und-mehr-europaeische-Verbindungen-14065534",
+      "https://unser-bau.de/bau/infrastruktur-tiefbau/bahnbau/deutsche-bahn-plant-2027-massive-baustellen-zwischen-koeln-frankfurt-und-dem-ruhrgebiet/"
+    ]
+  },
+  {
+    "id": "berlin-spandau-hamburg-2027",
+    "name": "Berlin-Spandau (Strecke Berlin – Hamburg)",
+    "program": "Other major closure",
+    "status": "planned",
+    "start": "2027-10-16",
+    "end": "2027-12-11",
+    "date_precision": "day",
+    "closure_type": "partial",
+    "db_lines": [
+      6100
+    ],
+    "via": [
+      "Berlin Hbf",
+      "Berlin-Spandau",
+      "Falkensee",
+      "Nauen"
+    ],
+    "notes": "Bauarbeiten in Berlin-Spandau (zeitgleich mit Phase D Lehrte – Berlin). Fernzüge Berlin – Hamburg umgeleitet, +35 bis 45 min; keine Direktzüge Berlin – Kopenhagen. Genauer Sperrumfang nicht veröffentlicht; via-Stationen nur Näherung.",
+    "sources": [
+      "https://www.deutschebahn.com/de/presse/presse-regional/pr-berlin-de/aktuell/presseinformationen/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen--14065460",
+      "https://www.inside-digital.de/news/bahn-baustellen-2027-ice-strecken-gesperrt"
+    ]
+  }
+]

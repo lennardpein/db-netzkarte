@@ -1,0 +1,84 @@
+name: Build & deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 4 * * 1"   # every Monday: refresh timetable + OSM data
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        description: "Rebuild map data from OSM + GTFS"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Decide whether to rebuild data
+        id: mode
+        run: |
+          if [[ "${{ github.event_name }}" == "schedule" || "${{ inputs.rebuild }}" == "true" ]] \
+             || git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -qE '^(data/closures.json|pipeline/)'; then
+            echo "rebuild=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "rebuild=false" >> "$GITHUB_OUTPUT"
+          fi
+        shell: bash
+
+      - name: Install tools
+        if: steps.mode.outputs.rebuild == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y osmium-tool build-essential libsqlite3-dev zlib1g-dev
+          git clone --depth 1 https://github.com/felt/tippecanoe.git /tmp/tippecanoe
+          make -C /tmp/tippecanoe -j"$(nproc)" && sudo make -C /tmp/tippecanoe install
+
+      - uses: actions/setup-python@v5
+        if: steps.mode.outputs.rebuild == 'true'
+        with:
+          python-version: "3.11"
+
+      - name: Build data
+        if: steps.mode.outputs.rebuild == 'true'
+        run: |
+          python -m venv pipeline/.venv
+          pipeline/.venv/bin/pip install -q -r pipeline/requirements.txt
+          pipeline/make.sh
+
+      - name: Commit refreshed data
+        if: steps.mode.outputs.rebuild == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || (git commit -m "Refresh map data" && git push)
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
